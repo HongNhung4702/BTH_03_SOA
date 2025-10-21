@@ -1,0 +1,17 @@
+# Bỏ qua môi trường ảo
+.venv/
+venv/
+
+# Cache của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode hoặc IDE
+.vscode/
+.idea/
+
+# File hệ thống
+.DS_Store
+Thumbs.db
